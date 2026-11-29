@@ -23,3 +23,12 @@ Diseñar e implementar una solución que permita consultar en tiempo real la ubi
 * Calcular y mostrar el tiempo estimado de llegada de los autobuses a la ubicación o parada del usuario.
 * Registrar y notificar retrasos para aplicar viajes gratuitos cuando corresponda.
 * Gestionar un sistema de recompensas o descuentos por acumulación de viajes.
+
+## 1.5. Interesados
+
+| Interesado | Relación con el proyecto | Necesidad principal |
+|---|---|---|
+| Usuarios del autobús urbano | Ciudadanos que utilizan el servicio a diario | Conocer ubicación real, tiempos de espera, retrasos y recibir incentivos |
+| Empresa operadora de autobuses | Gestiona la flota, líneas, horarios y vehículos | Contar con seguimiento fiable de la flota e información operativa clara |
+| Ayuntamiento de Talavera de la Reina | Responsable institucional de la movilidad urbana | Mejorar la calidad, puntualidad y atractivo del transporte público |
+| Equipo de desarrollo / administración ASIR | Diseña, despliega y mantiene la infraestructura y servicios | Disponer de sistemas estables, seguros, mantenibles y bien documentados |
