@@ -36,3 +36,12 @@ Definir, diseñar e implantar una solución completa que permita consultar de fo
 | Empresa operadora de autobuses | Entidad encargada de operar la flota, líneas, rutas, horarios y conductores | Contar con seguimiento preciso de la flota y datos operativos útiles para gestionar el servicio |
 | Ayuntamiento de Talavera de la Reina | Administración local responsable de la movilidad urbana y el transporte público | Mejorar la calidad del servicio, la puntualidad, la satisfacción ciudadana y el uso del transporte público |
 | Equipo de desarrollo / administración ASIR | Responsables del diseño, despliegue, seguridad, mantenimiento y documentación | Contar con una arquitectura ordenada, segura, mantenible y bien documentada en todo su ciclo de vida |
+
+### Mapa de interesados
+
+| Interesado | Nivel de interés | Nivel de influencia | Estrategia de gestión |
+|---|---|---|---|
+| Usuarios del autobús urbano | Alto | Medio | Informar y ofrecer canales claros de avisos e incentivos |
+| Empresa operadora de autobuses | Alto | Alto | Involucrar y coordinar datos operativos y seguimiento |
+| Ayuntamiento de Talavera de la Reina | Alto | Alto | Mantener informado y alinear con objetivos de movilidad urbana |
+| Equipo de desarrollo / administración ASIR | Alto | Alto | Gestionar directamente diseño, despliegue, seguridad y documentación |
