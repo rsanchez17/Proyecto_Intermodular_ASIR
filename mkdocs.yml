@@ -3,10 +3,5 @@ site_name: Proyecto Intermodular ASIR
 nav:
   - Inicio: index.md
   - Introducción: 01_introduccion.md
-
-  site_name: Proyecto Intermodular ASIR
-
-nav:
-  - Inicio: index.md
-  - Introducción: 01_introduccion.md
   - Contexto y DAFO: 02_contexto.md
+  - Alcance: 03_alcance.md
